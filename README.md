@@ -17,3 +17,5 @@
 - `includes/data.php`: المحتوى
 - `includes/layout.php`: الترويسة والتذييل
 - `assets/style.css`: التنسيق
+## رابط المستودع (GitHub)
+https://github.com/alzwenradwan-ui/hallucination-lab
