@@ -19,3 +19,5 @@
 
 ## إعداد المستودع
 - الطالب: رضوان الزوين (`alzwenradwan-ui`)
+## رابط المستودع (GitHub)
+https://github.com/alzwenradwan-ui/hallucination-lab
